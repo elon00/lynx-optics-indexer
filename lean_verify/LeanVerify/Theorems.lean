@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms lynx_optics_indexer_reentrancy_blocked
+#print axioms lynx_optics_indexer_underpaid_rejected
+#print axioms lynx_optics_indexer_zero_owner_rejected
+#print axioms lynx_optics_indexer_mint_preserves_cap
+#print axioms lynx_optics_indexer_mint_conserves_supply_diff
+end LeanVerify
